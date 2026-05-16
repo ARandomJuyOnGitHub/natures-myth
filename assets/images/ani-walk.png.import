@@ -3,11 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ce50jdtf6f3il"
-valid=false
+path="res://.godot/imported/ani-walk.png-6de3aca9030a2407785e31447ebb58a9.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/images/ani-walk.png"
+dest_files=["res://.godot/imported/ani-walk.png-6de3aca9030a2407785e31447ebb58a9.ctex"]
 
 [params]
 

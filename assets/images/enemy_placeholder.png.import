@@ -3,11 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6xqpuyg0oj2n"
-valid=false
+path="res://.godot/imported/enemy_placeholder.png-b20659ab083fbfb42ec65972b5fd8735.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
 source_file="res://assets/images/enemy_placeholder.png"
+dest_files=["res://.godot/imported/enemy_placeholder.png-b20659ab083fbfb42ec65972b5fd8735.ctex"]
 
 [params]
 
